@@ -5,6 +5,8 @@ import { useOrderContext } from "@/context/orderContext";
 import { motion } from "framer-motion";
 import { useEffect } from "react";
 
+
+
 const containerVariants = {
   hidden: { opacity: 0, x: "150vh" },
   visible: {
